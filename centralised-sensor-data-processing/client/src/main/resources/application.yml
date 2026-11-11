@@ -1,0 +1,9 @@
+spring:
+    main:
+        web-application-type: none
+
+sensor:
+    web-server-base-url: http://localhost:8080
+    ip: localhost
+    port: 8081
+    readings-file: readings.csv

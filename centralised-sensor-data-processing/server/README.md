@@ -136,7 +136,7 @@ While the server is running, the H2 console is available at `http://localhost:80
 ## Running and testing
 
 ```bash
-./gradlew bootRun   # start the server
+./gradlew bootRun   # resetGenerationStartTime the server
 ./gradlew test      # run the tests
 ```
 

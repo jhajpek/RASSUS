@@ -28,13 +28,10 @@ ext {
 dependencies {
 	implementation 'org.springframework.boot:spring-boot-starter-restclient'
 	implementation 'org.springframework.boot:spring-boot-starter-validation'
-
 	implementation 'tools.jackson.dataformat:jackson-dataformat-csv'
-
 	implementation "io.grpc:grpc-protobuf:${grpcVersion}"
 	implementation "io.grpc:grpc-stub:${grpcVersion}"
 	runtimeOnly "io.grpc:grpc-netty-shaded:${grpcVersion}"
-	compileOnly 'org.apache.tomcat:annotations-api:6.0.53'
 
 	developmentOnly 'org.springframework.boot:spring-boot-devtools'
 

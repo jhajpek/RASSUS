@@ -48,7 +48,7 @@ public class ReadingService {
 
         Reading reading = readingRepository.findByIdAndSensorId(readingId, sensorId).
                 orElseThrow(() -> new ReadingNotFoundException(String.format(
-                    "Reading with id=%d does not exist for sensor with id=%d", readingId, sensorId))
+                    "Reading with id %d does not exist for sensor with id %d", readingId, sensorId))
                 );
 
         return ReadingMapper.toReadingDto(reading);

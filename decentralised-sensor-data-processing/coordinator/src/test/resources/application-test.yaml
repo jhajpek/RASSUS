@@ -1,0 +1,7 @@
+spring:
+  kafka:
+    bootstrap-servers: ${spring.embedded.kafka.brokers}
+    consumer:
+      group-id: test-consumer
+      auto-offset-reset: earliest
+      enable-auto-commit: false

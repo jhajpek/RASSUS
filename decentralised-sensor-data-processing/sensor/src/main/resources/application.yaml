@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: sensor
+  kafka:
+    bootstrap-servers: localhost:9092
+    consumer:
+      auto-offset-reset: latest
+
+sensor:
+  readings-file: readings.csv
+  poll-timeout: 100ms
+  reading-interval: 1s
+  sort-interval: 5s
